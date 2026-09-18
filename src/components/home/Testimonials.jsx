@@ -9,39 +9,76 @@ import 'swiper/css';
 import 'swiper/css/free-mode';
 
 const reviews = [
-  { id: 1, name: "Alex Morgan", role: "CEO, Nexus", text: "They didn't just build a website; they built a legacy. The attention to detail is unmatched.", img: "https://randomuser.me/api/portraits/men/32.jpg" },
-  { id: 2, name: "Sarah Jenkins", role: "CMO, Bloom", text: "Our conversion rates doubled within a month. The horizontal scroll section is a game changer!", img: "https://randomuser.me/api/portraits/women/44.jpg" },
-  { id: 3, name: "David Choi", role: "Founder, TechFlow", text: "I've worked with many agencies, but this team operates on a different frequency. Pure genius.", img: "https://randomuser.me/api/portraits/men/86.jpg" },
-  { id: 4, name: "Emily Carter", role: "Director, Vogue", text: "Aesthetic perfection. They understood our brand voice better than we did.", img: "https://randomuser.me/api/portraits/women/65.jpg" },
-  { id: 5, name: "Michael Ross", role: "VP, Spotify", text: "Seamless animation, buttery smooth scroll. The tech stack they use is top-tier.", img: "https://randomuser.me/api/portraits/men/22.jpg" },
-  { id: 6, name: "Jessica Lee", role: "Product Lead, Uber", text: "They turned a chaotic idea into a structured masterpiece. Highly recommended.", img: "https://randomuser.me/api/portraits/women/33.jpg" },
+  {
+    id: 1,
+    role: "Founder & CEO, Dental Brand",
+    text: `Vinita's genuine talent shines through in her top-notch Google Ads campaigns that have delivered impressive ROI for our business. She not only understood our requirements but also crafted effective strategies that consistently surpassed our expectations.
+
+Her punctuality, responsiveness, and exceptional work ethic made our collaboration seamless. Her excellence is evident in every aspect – from the quality of her work to her communication and proactive approach.`,
+  },
+  {
+    id: 2,
+    role: "Head of Marketing",
+    text: `Vinita is super knowledgeable on Google advertising. She pointed me to many metrics, bid strategies, and general ad best practices that were helpful.
+
+She did a great job of evaluating our account, finding areas to improve on, and optimizing various segments. Highly recommended. :) :) Many Thanks!!`,
+  },
+  {
+    id: 3,
+    role: "Founder, Apparel Brand",
+    text: `The team at GrowVia has gone above and beyond when it comes to delivering results across Google and Meta Ads. They not only helped us achieve exceptional performance but also enabled us to hit our revenue targets for the entire year. We’re extremely happy with the results and the impact they’ve made on our business. Highly recommended!`,
+  }
 ];
 
-// Reusable Single Review Card (RESTORED TO ORIGINAL GLASSY COLORS)
-const ReviewCard = ({ review }) => (
-  <div className="w-full h-full bg-white/5 border border-white/10 p-6 md:p-8 rounded-2xl backdrop-blur-sm hover:bg-white/10 hover:border-white/30 transition-all duration-300 cursor-grab active:cursor-grabbing group flex flex-col justify-between">
-    <div>
-      <div className="flex justify-between items-start mb-6">
-        <div className="flex gap-1 text-yellow-500 text-sm">
-          {[...Array(5)].map((_, i) => <FaStar key={i} />)}
-        </div>
-        <FaQuoteLeft className="text-2xl text-white/20 group-hover:text-blue-500 transition-colors" />
-      </div>
+// Reusable Single Review Card
+const ReviewCard = ({ review }) => {
+  const [isExpanded, setIsExpanded] = React.useState(false);
+  const maxLength = 130;
+  const isLong = review.text.length > maxLength;
 
-      <p className="text-base md:text-lg text-gray-300 leading-relaxed mb-8 group-hover:text-white transition-colors">
-        "{review.text}"
-      </p>
-    </div>
+  const displayText = !isLong || isExpanded
+    ? review.text
+    : review.text.slice(0, maxLength).trim() + '...';
 
-    <div className="flex items-center gap-4 mt-auto">
-      <img src={review.img} alt={review.name} className="w-12 h-12 rounded-full border-2 border-white/10 object-cover pointer-events-none" />
+  return (
+    <div className="w-full h-full bg-white/5 border border-white/10 p-6 md:p-8 rounded-2xl backdrop-blur-sm hover:bg-white/10 hover:border-white/30 transition-all duration-300 cursor-grab active:cursor-grabbing group flex flex-col justify-between">
       <div>
-        <h4 className="text-white font-bold">{review.name}</h4>
-        <p className="text-xs text-gray-400 uppercase tracking-wider">{review.role}</p>
+        <div className="flex justify-between items-start mb-6">
+          <div className="flex gap-1 text-yellow-500 text-sm">
+            {[...Array(5)].map((_, i) => <FaStar key={i} />)}
+          </div>
+          <FaQuoteLeft className="text-2xl text-white/20 group-hover:text-blue-500 transition-colors" />
+        </div>
+
+        <p className="text-sm md:text-base text-gray-300 leading-relaxed mb-4 whitespace-pre-line group-hover:text-white transition-colors">
+          "{displayText}"
+        </p>
+
+        {isLong && (
+          <button
+            onClick={(e) => {
+              e.stopPropagation();
+              setIsExpanded(!isExpanded);
+            }}
+            className="text-blue-400 hover:text-blue-300 font-semibold text-xs md:text-sm mb-4 transition-colors cursor-pointer underline decoration-blue-500/40 underline-offset-4 hover:decoration-blue-400"
+          >
+            {isExpanded ? 'Read Less' : 'Read More'}
+          </button>
+        )}
+      </div>
+
+      <div className="flex items-center gap-3 mt-auto pt-4 border-t border-white/10">
+        <div className="w-10 h-10 rounded-full bg-blue-600/30 border border-blue-500/50 flex items-center justify-center font-bold text-white text-sm">
+          GV
+        </div>
+        <div>
+          <h4 className="text-white font-bold text-sm md:text-base">{review.role}</h4>
+          <p className="text-[11px] text-blue-400 font-medium uppercase tracking-wider">Verified Client Review</p>
+        </div>
       </div>
     </div>
-  </div>
-);
+  );
+};
 
 const Testimonials = () => {
   return (

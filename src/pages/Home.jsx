@@ -10,6 +10,8 @@ import HorizontalScroll from '../components/home/HorizontalScroll';
 import Capabilities from '../components/home/Capabilities';
 import MagicSection from '../components/home/MagicSection';
 import GrowviaMarquee from '../components/home/GrowviaMarquee';
+import PartnerBadges from '../components/home/PartnerBadges';
+
 const Home = () => {
 
   // Page specific animations yahan trigger kar sakte ho
@@ -36,6 +38,10 @@ const Home = () => {
 
       <div className="home-section">
         <GrowviaMarquee />
+      </div>
+
+      <div className="home-section">
+        <PartnerBadges />
       </div>
 
 
@@ -74,9 +80,9 @@ const Home = () => {
         <Capabilities />
       </div>
 
-      {/* <div className="home-section">
+      <div className="home-section">
         <Testimonials />
-      </div> */}
+      </div>
     </div>
   );
 };

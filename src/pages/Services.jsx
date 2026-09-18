@@ -12,42 +12,42 @@ const services = [
     title: "Google Ads",
     desc: "We build Google Ads accounts that are structured for scalability and profitability, not just initial performance.",
     features: ["High‑intent keyword strategy", "Clean account structure", "Conversion‑focused bidding", "Proper GA4 & GTM tracking", "Continuous data analysis"],
-    img: "/images/new/IMG_0688.JPG.jpeg"
+    img: "https://images.unsplash.com/photo-1628320281190-89b24da58b0f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z29vZ2xlJTIwYWRzfGVufDB8fDB8fHww"
   },
   {
     id: "02",
     title: "Meta Ads",
     desc: "Meta Ads are not about boosting posts or chasing cheap leads. They’re about creative + audience + funnel alignment.",
     features: ["Clear offer positioning", "Funnel‑based structure", "Creative testing with intent", "Retargeting that converts", "Scaling without breaking "],
-    img: "/images/new/IMG_0689.JPG.jpeg"
+    img: "https://images.unsplash.com/photo-1665799871677-f1fd17338b43?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TWV0YSUyMEFkc3xlbnwwfHwwfHx8MA%3D%3D"
   },
   {
     id: "03",
     title: "LinkedIn Ads",
     desc: "LinkedIn Ads only work when they’re built for the right objective. We reach the people who make the calls.",
     features: ["B2B lead generation", "High‑value service funnels", "Decision‑maker targeting", "Cost‑controlled scaling"],
-    img: "/images/new/IMG_0690.JPG.jpeg"
+    img: "https://images.unsplash.com/photo-1676738389177-84a9a2629219?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fExpbmtlZEluJTIwQWRzfGVufDB8fDB8fHww"
   },
   {
     id: "04",
     title: "Microsoft / Bing Ads",
     desc: "Bing Ads are often ignored, which is exactly why they work. Capture untapped demand with higher efficiency.",
     features: ["Capture untapped demand", "Lower overall blended CPA", "Paid media efficiency", "Targeted search intent"],
-    img: "/images/new/IMG_0691.JPG.jpeg"
+    img: "https://images.unsplash.com/photo-1632239776255-0a7f24814df2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TWljcm9zb2Z0JTIwJTJGJTIwQmluZyUyMEFkc3xlbnwwfHwwfHx8MA%3D%3D"
   },
   {
     id: "05",
     title: "Organic Social Media",
     desc: "Organic social should support growth, not exist for aesthetics. We focus on content that builds genuine trust.",
     features: ["Trust-building content", "Messaging alignment", "Platform‑specific strategy", "Growth-led engagement"],
-    img: "/images/social-media.jpeg"
+    img: "https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8U29jaWFsJTIwTWVkaWF8ZW58MHx8MHx8fDA%3D"
   },
   {
     id: "06",
     title: "Website Development",
     desc: "A beautiful website that doesn’t convert is a liability. We build conversion-first sites that guide users clearly.",
     features: ["Fast loading speeds", "Clear user guidance", "Support paid traffic", "Lead & sales optimization"],
-    img: "/images/website.jpeg"
+    img: "https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2Vic2l0ZSUyMGRldmVsb3BtZW50fGVufDB8fDB8fHww"
   },
   {
     id: "07",
@@ -129,7 +129,7 @@ const ServicesAlternate = () => {
   return (
     // Black Background Applied Here
     <div ref={containerRef} className="bg-[#050505] min-h-screen text-white w-full selection:bg-blue-600 selection:text-white">
-      
+
       {/* --- HERO SECTION --- */}
       <section className="pt-32 pb-20 px-6 md:px-20 max-w-[1400px] mx-auto">
         <p className="srv-hero text-blue-500 font-bold uppercase tracking-[0.2em] text-sm mb-4">GrowVia Expertise</p>
@@ -147,7 +147,7 @@ const ServicesAlternate = () => {
           return (
             <section key={index} className="w-full px-6 md:px-20 max-w-[1400px] mx-auto">
               <div className={`flex flex-col lg:flex-row items-center gap-12 md:gap-24 ${isEven ? '' : 'lg:flex-row-reverse'}`}>
-                
+
                 {/* IMAGE SIDE (Restored to Exact Original Layout) */}
                 <div ref={addToItems} className="w-full lg:w-1/2 aspect-[4/3] lg:aspect-[16/11] overflow-hidden rounded-3xl relative group bg-gray-900 border border-white/5">
                   <div className="w-full h-full overflow-hidden">

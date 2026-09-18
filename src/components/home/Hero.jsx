@@ -104,10 +104,10 @@ const Hero = () => {
         </div>
 
         {/* --- BUTTON --- */}
-        <div className="flex flex-col items-center justify-center gap-10 max-w-6xl mx-auto mb-14">
+        <div className="flex flex-col items-center justify-center max-w-6xl mx-auto mb-14">
           <div className="hero-btn">
             <Link to="/contact">
-              <button className="group relative px-10 py-5 bg-black text-white rounded-full font-bold overflow-hidden transition-all flex items-center gap-3">
+              <button className="group relative px-10 py-5 bg-black text-white rounded-full font-bold overflow-hidden transition-all flex items-center gap-3 shadow-lg">
                 <span className="relative z-10">Book Your Free Consultation</span>
                 <FiArrowRight className="relative z-10 text-xl group-hover:translate-x-2 transition-transform" />
                 <div className="absolute inset-0 bg-blue-600 translate-y-full group-hover:translate-y-0 transition-transform duration-500" />
