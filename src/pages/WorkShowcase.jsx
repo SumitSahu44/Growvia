@@ -12,7 +12,7 @@ const projects = [
     id: "01",
     client: "Nike Air",
     category: "Social Media",
-    year: "2025",
+    year: "2020",
     description: "Launching the new Air Max series with a high-energy AR filter campaign on Instagram.",
     img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=2070&auto=format&fit=crop"
   },
@@ -20,7 +20,7 @@ const projects = [
     id: "02",
     client: "Spotify Wrapped",
     category: "Data Viz",
-    year: "2025",
+    year: "2020",
     description: "Turning user data into shareable art. A deep dive into the UX of the year's biggest viral event.",
     img: "https://images.unsplash.com/photo-1611339555312-e607c8352fd7?q=80&w=2074&auto=format&fit=crop"
   },
@@ -189,7 +189,7 @@ const WorkShowcase = () => {
           </button>
         </Link>
       </div>
-  
+
     </section>
   );
 };

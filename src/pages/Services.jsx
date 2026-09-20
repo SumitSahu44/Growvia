@@ -33,7 +33,7 @@ const services = [
     title: "Microsoft / Bing Ads",
     desc: "Bing Ads are often ignored, which is exactly why they work. Capture untapped demand with higher efficiency.",
     features: ["Capture untapped demand", "Lower overall blended CPA", "Paid media efficiency", "Targeted search intent"],
-    img: "https://images.unsplash.com/photo-1632239776255-0a7f24814df2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TWljcm9zb2Z0JTIwJTJGJTIwQmluZyUyMEFkc3xlbnwwfHwwfHx8MA%3D%3D"
+    img: "/images/bing.png"
   },
   {
     id: "05",

@@ -112,16 +112,16 @@ const About = () => {
               <span className="text-xs font-bold uppercase tracking-widest text-gray-400">Years Exp</span>
             </div>
             <div>
-              <span className="block text-4xl font-black">50+</span>
+              <span className="block text-4xl font-black">200+</span>
               <span className="text-xs font-bold uppercase tracking-widest text-gray-400">Projects</span>
             </div>
           </div>
 
           <div className="reveal-text">
             <Link to="/about" >
-            <button className="bg-black text-white px-8 py-4 rounded-full font-bold uppercase tracking-widest text-xs hover:bg-blue-600 hover:scale-105 transition-all duration-300 shadow-xl flex items-center gap-2">
-              Discover More <FiArrowUpRight className="text-lg" />
-            </button>
+              <button className="bg-black text-white px-8 py-4 rounded-full font-bold uppercase tracking-widest text-xs hover:bg-blue-600 hover:scale-105 transition-all duration-300 shadow-xl flex items-center gap-2">
+                Discover More <FiArrowUpRight className="text-lg" />
+              </button>
             </Link>
           </div>
 
